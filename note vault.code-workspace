@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "note vault",
+			"path": "."
+		},
+		{
+			"name": "community-project",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
